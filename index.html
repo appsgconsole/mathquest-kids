@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MathQuest Kids</title>
+<meta name="description" content="A colorful math practice game for ages 3 to 12, in seven languages. No ads, no tracking.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --bg: #FBFAFC; --card: #FFFFFF; --ink: #1C1720; --soft: #554E60;
+    --rule: #E6E2EC; --accent: #6B21D4; --accent-soft: #F1EAFD;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14111A; --card: #1C1824; --ink: #EDE9F2; --soft: #A79FB4;
+      --rule: #2E2839; --accent: #BE95FF; --accent-soft: #2A1D42;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 20px 72px;
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 52px 0 32px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  header img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
+  .title h1 { font-size: clamp(27px, 5vw, 36px); margin: 0 0 4px; letter-spacing: -.015em; line-height: 1.15; }
+  .title p { margin: 0; color: var(--soft); font-size: 16px; }
+
+  .lead {
+    background: var(--card); border: 1px solid var(--rule);
+    border-radius: 12px; padding: 20px 22px; margin-bottom: 28px;
+  }
+  .lead p { margin: 0 0 12px; }
+  .lead p:last-child { margin: 0; }
+
+  h2 { font-size: 18px; margin: 32px 0 12px; }
+  ul { margin: 0 0 16px; padding-left: 22px; color: var(--soft); }
+  li { margin-bottom: 7px; }
+  li strong { color: var(--ink); font-weight: 600; }
+
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; }
+  .links a {
+    display: inline-block; padding: 10px 16px; border-radius: 9px;
+    background: var(--accent-soft); color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    text-decoration: none; font-weight: 600; font-size: 15px;
+  }
+  .links a:hover { text-decoration: underline; }
+  .links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  a { color: var(--accent); text-underline-offset: 2px; }
+  footer {
+    margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--rule);
+    color: var(--soft); font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="icon.png" alt="MathQuest Kids app icon: a purple owl surrounded by numbers and math symbols">
+  <div class="title">
+    <h1>MathQuest Kids</h1>
+    <p>Math practice for ages 3–12, in seven languages</p>
+  </div>
+</header>
+
+<div class="lead">
+  <p>MathQuest Kids turns math practice into a game children want to come
+  back to. Thirty-three kinds of challenge, from counting objects to slopes
+  and prime factors, grouped into four age bands so a five-year-old and an
+  eleven-year-old each meet work that fits them.</p>
+  <p>It runs entirely offline. There are no ads, no tracking, and no account
+  is needed to play.</p>
+</div>
+
+<h2>What's inside</h2>
+<ul>
+  <li><strong>Four age bands</strong> — 3–5, 6–7, 8–10 and 11–12, each with its own topics</li>
+  <li><strong>Seven languages</strong> — English, Spanish, Portuguese, French, German, Italian and Polish</li>
+  <li><strong>Read-aloud questions</strong> for children who cannot read yet</li>
+  <li><strong>Hints and explanations</strong>, so a wrong answer still teaches something</li>
+  <li><strong>Several kid profiles</strong> on one device, each with its own progress</li>
+  <li><strong>A weekly report</strong> for parents, and a parents' area behind a check</li>
+</ul>
+
+<h2>Privacy in one line</h2>
+<p>Nothing leaves the device unless a parent deliberately turns on cloud
+sync — and even then, only the score figures travel. Names, PINs and
+activity history stay on the phone.</p>
+
+<div class="links">
+  <a href="privacy-policy.html">Privacy Policy</a>
+  <a href="terms-of-use.html">Terms of Use</a>
+  <a href="mailto:apps.gconsole@gmail.com">Contact support</a>
+</div>
+
+<footer>
+  <p style="margin:0">Support: <a href="mailto:apps.gconsole@gmail.com">apps.gconsole@gmail.com</a></p>
+</footer>
+
+</main>
+</body>
+</html>
